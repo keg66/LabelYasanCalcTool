@@ -292,7 +292,7 @@ def create_label_yasan_alym(*args):
 
         _message(
             doc,
-            "ラベル屋さん",
+            "ラベル屋さん™",
             f"{len(rows)}件のラベルデータを作成しました。\n\n{output_path}",
         )
 
@@ -303,7 +303,7 @@ def create_label_yasan_alym(*args):
             details += f"\n\n詳細ログ: {log_path}"
         _message(
             doc,
-            "ラベル屋さん - エラー",
+            "ラベル屋さん™ - エラー",
             details,
             error=True,
         )
